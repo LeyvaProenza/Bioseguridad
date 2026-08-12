@@ -1,93 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 470" role="img" aria-label="Diseño ergonómico del consultorio dental: posición de trabajo del odontólogo, zonas de alcance, postura correcta, iluminación y lesiones más frecuentes">
   <defs>
     <style>
-      text { font-family: system-ui, sans-serif; }
+      text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .t-title { font-size: 17px; font-weight: 700; fill: #0E6E5E; }
+      .t-card { font-size: 13.5px; font-weight: 700; fill: #0E6E5E; }
+      .t-label { font-size: 10.5px; fill: #1B2B26; }
+      .t-dim { font-size: 10px; fill: #5B6E68; }
+      .t-note { font-size: 10px; fill: #5B6E68; }
+      .t-ok { font-size: 10.5px; fill: #1B2B26; }
+      .t-bad { font-size: 10.5px; font-weight: 700; fill: #B42318; }
     </style>
   </defs>
 
-  <!-- Title -->
-  <text x="410" y="28" font-size="18" font-weight="700" fill="#2c3e50" text-anchor="middle">Diseño Ergonómico del Consultorio Dental</text>
+  <title>Diseño Ergonómico del Consultorio Dental</title>
+  <text x="420" y="28" class="t-title" text-anchor="middle">Diseño Ergonómico del Consultorio Dental</text>
 
-  <!-- ========== LAYOUT PRINCIPAL ========== -->
+  <!-- ============ PANEL IZQUIERDO: POSICIÓN DE TRABAJO (VISTA LATERAL) ============ -->
+  <rect x="12" y="42" width="420" height="416" rx="14" fill="#FFFFFF" stroke="#DDE6E1" stroke-width="1.5"/>
+  <text x="26" y="66" class="t-card">Posición de trabajo (vista lateral)</text>
 
-  <!-- Zona primaria (15-25 cm) -->
-  <ellipse cx="280" cy="210" rx="90" ry="65" fill="#27ae60" fill-opacity="0.1" stroke="#27ae60" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <text x="195" y="155" font-size="9" fill="#27ae60" font-weight="600">Zona primaria</text>
-  <text x="195" y="167" font-size="9" fill="#27ae60">15-25 cm</text>
+  <!-- Lámpara -->
+  <rect x="200" y="68" width="88" height="8" rx="4" fill="#E9A93D"/>
+  <text x="244" y="62" class="t-note" fill="#B07D12" text-anchor="middle">Lámpara operatoria</text>
+  <text x="296" y="64" class="t-dim">60-80°</text>
+  <line x1="214" y1="76" x2="122" y2="272" stroke="#E9A93D" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.65"/>
+  <line x1="274" y1="76" x2="200" y2="280" stroke="#E9A93D" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.65"/>
 
-  <!-- Zona secundaria (25-45 cm) -->
-  <ellipse cx="280" cy="210" rx="160" ry="110" fill="#f39c12" fill-opacity="0.06" stroke="#f39c12" stroke-width="1" stroke-dasharray="8,4"/>
-  <text x="125" y="115" font-size="9" fill="#f39c12" font-weight="600">Zona secundaria</text>
-  <text x="125" y="127" font-size="9" fill="#f39c12">25-45 cm</text>
+  <!-- Sillón del paciente (supino) -->
+  <rect x="60" y="238" width="20" height="84" rx="9" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <circle cx="70" cy="232" r="11" fill="#94A3B8"/>
+  <rect x="82" y="290" width="212" height="24" rx="11" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <rect x="110" y="314" width="9" height="24" rx="3" fill="#94A3B8"/>
+  <rect x="266" y="314" width="9" height="24" rx="3" fill="#94A3B8"/>
+  <rect x="100" y="338" width="184" height="7" rx="3.5" fill="#94A3B8"/>
 
-  <!-- Sillón del paciente -->
-  <rect x="240" y="180" width="80" height="120" rx="16" fill="#3498db" stroke="#2471a3" stroke-width="2"/>
-  <text x="280" y="230" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Sillón</text>
-  <text x="280" y="246" font-size="11" fill="#d6eaf8" text-anchor="middle">Paciente</text>
-  <text x="280" y="275" font-size="9" fill="#fff" text-anchor="middle" opacity="0.8">40-55 cm</text>
+  <!-- Paciente -->
+  <circle cx="80" cy="280" r="13" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <rect x="92" y="284" width="188" height="12" rx="6" fill="#E2E8F0" opacity="0.9"/>
+  <circle cx="94" cy="276" r="5" fill="#E63946"/>
+  <text x="222" y="274" class="t-dim" text-anchor="middle">Paciente</text>
+
+  <!-- Altura del sillón -->
+  <line x1="316" y1="292" x2="316" y2="352" stroke="#5B6E68" stroke-width="1.2"/>
+  <line x1="311" y1="292" x2="321" y2="292" stroke="#5B6E68" stroke-width="1.2"/>
+  <line x1="311" y1="352" x2="321" y2="352" stroke="#5B6E68" stroke-width="1.2"/>
+  <text x="322" y="326" class="t-dim" transform="rotate(-90 322 326)" text-anchor="middle">40-55 cm</text>
 
   <!-- Taburete del odontólogo -->
-  <rect x="248" y="90" width="64" height="55" rx="12" fill="#27ae60" stroke="#1e8449" stroke-width="2"/>
-  <text x="280" y="115" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">Odontólogo</text>
-  <text x="280" y="130" font-size="9" fill="#d5f5e3" text-anchor="middle">sentado</text>
+  <ellipse cx="86" cy="330" rx="38" ry="8" fill="#FFFFFF" stroke="#14907B" stroke-width="2"/>
+  <rect x="79" y="338" width="14" height="50" rx="4" fill="#14907B"/>
+  <ellipse cx="86" cy="390" rx="22" ry="6" fill="#14907B"/>
+  <circle cx="66" cy="390" r="3" fill="#14907B"/>
+  <circle cx="75" cy="396" r="3" fill="#14907B"/>
+  <circle cx="86" cy="398" r="3" fill="#14907B"/>
+  <circle cx="97" cy="396" r="3" fill="#14907B"/>
+  <circle cx="106" cy="390" r="3" fill="#14907B"/>
+  <line x1="66" y1="382" x2="134" y2="382" stroke="#CBD5E1" stroke-width="2"/>
 
-  <!-- Flecha relación de altura -->
-  <line x1="230" y1="95" x2="230" y2="175" stroke="#5d6d7e" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="210" y="140" font-size="8" fill="#e74c3c" text-anchor="middle" transform="rotate(-90,210,140)">Asiento más alto</text>
+  <!-- Odontólogo (figura de línea, postura correcta) -->
+  <circle cx="88" cy="242" r="13" fill="#EAF7F3" stroke="#0E6E5E" stroke-width="2.5"/>
+  <line x1="88" y1="255" x2="90" y2="262" stroke="#0E6E5E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="90" y1="262" x2="95" y2="318" stroke="#0E6E5E" stroke-width="5" stroke-linecap="round"/>
+  <line x1="91" y1="272" x2="106" y2="280" stroke="#0E6E5E" stroke-width="4" stroke-linecap="round"/>
+  <line x1="106" y1="280" x2="98" y2="282" stroke="#0E6E5E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="98" cy="282" r="3.5" fill="#0E6E5E"/>
+  <line x1="98" y1="282" x2="94" y2="278" stroke="#5B6E68" stroke-width="1.5"/>
+  <line x1="95" y1="318" x2="108" y2="348" stroke="#0E6E5E" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="108" y1="348" x2="102" y2="380" stroke="#0E6E5E" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="102" y1="380" x2="88" y2="384" stroke="#0E6E5E" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="58" y="218" class="t-label" text-anchor="middle">Odontólogo</text>
 
-  <!-- Mesa de instrumental -->
-  <rect x="380" y="190" width="70" height="50" rx="6" fill="#e67e22" stroke="#d35400" stroke-width="1.5"/>
-  <text x="415" y="212" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">Mesa</text>
-  <text x="415" y="226" font-size="9" fill="#fdebd0" text-anchor="middle">Instrumental</text>
+  <text x="222" y="432" class="t-dim" text-anchor="middle">Taburete: base 5 ruedas · respaldo lumbar · sin reposabrazos · asiento &gt; sillón</text>
 
-  <!-- Asistente dental -->
-  <circle cx="400" cy="310" r="20" fill="#9b59b6" stroke="#7d3c98" stroke-width="1.5"/>
-  <text x="400" y="314" font-size="9" font-weight="600" fill="#fff" text-anchor="middle">Asist.</text>
+  <!-- ============ COLUMNA DERECHA ============ -->
 
-  <!-- Lámpara operatoria -->
-  <rect x="260" y="55" width="40" height="10" rx="5" fill="#f1c40f" stroke="#d4ac0d" stroke-width="1.5"/>
-  <text x="280" y="50" font-size="9" fill="#e74c3c" font-weight="600" text-anchor="middle">Lámpara 25-30K lux</text>
-  <!-- Rayos de luz -->
-  <line x1="270" y1="65" x2="260" y2="175" stroke="#f1c40f" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
-  <line x1="290" y1="65" x2="300" y2="175" stroke="#f1c40f" stroke-width="1" stroke-dasharray="3,3" opacity="0.5"/>
-  <text x="250" y="105" font-size="8" fill="#d4ac0d" font-weight="600">60-80°</text>
+  <!-- Card 1: Zonas de alcance -->
+  <rect x="448" y="42" width="380" height="124" rx="14" fill="#FFFFFF" stroke="#DDE6E1" stroke-width="1.5"/>
+  <rect x="466" y="56" width="4" height="16" rx="2" fill="#0E6E5E"/>
+  <text x="478" y="68" class="t-card">Zonas de Alcance</text>
 
-  <!-- ========== POSTURA CORRECTA ========== -->
-  <rect x="530" y="55" width="270" height="200" rx="12" fill="#f0faf4" stroke="#27ae60" stroke-width="1.5"/>
-  <text x="665" y="82" font-size="14" font-weight="700" fill="#27ae60" text-anchor="middle">Postura Correcta</text>
-  <line x1="550" y1="92" x2="780" y2="92" stroke="#27ae60" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="500" cy="112" r="52" fill="#E63946" fill-opacity="0.07" stroke="#E63946" stroke-width="1.5" stroke-dasharray="2,4"/>
+  <circle cx="500" cy="112" r="36" fill="#E9A93D" fill-opacity="0.12" stroke="#E9A93D" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <circle cx="500" cy="112" r="20" fill="#2EC4A0" fill-opacity="0.18" stroke="#2EC4A0" stroke-width="2"/>
+  <circle cx="500" cy="112" r="3" fill="#0E6E5E"/>
 
-  <text x="550" y="115" font-size="11" fill="#2c3e50">✓  Espalda recta, respaldo lumbar</text>
-  <text x="550" y="135" font-size="11" fill="#2c3e50">✓  Pies apoyados en suelo</text>
-  <text x="550" y="155" font-size="11" fill="#2c3e50">✓  Codos 80-100° flexión</text>
-  <text x="550" y="175" font-size="11" fill="#2c3e50">✓  Muñecas en posición neutra</text>
-  <text x="550" y="195" font-size="11" fill="#2c3e50">✓  Asiento > altura sillón paciente</text>
+  <circle cx="576" cy="82" r="5" fill="#2EC4A0"/>
+  <text x="590" y="86" class="t-label">Primaria: 15-25 cm — instrumental más usado</text>
+  <circle cx="576" cy="110" r="5" fill="#E9A93D"/>
+  <text x="590" y="114" class="t-label">Secundaria: 25-45 cm — uso frecuente</text>
+  <circle cx="576" cy="138" r="5" fill="#E63946"/>
+  <text x="590" y="142" class="t-label">Terciaria: &gt;45 cm — uso ocasional</text>
 
-  <text x="550" y="222" font-size="11" font-weight="700" fill="#e74c3c">✗  Flexión cuello >20°</text>
-  <text x="550" y="242" font-size="11" font-weight="700" fill="#e74c3c">✗  Giros bruscos del tronco</text>
+  <!-- Card 2: Postura correcta -->
+  <rect x="448" y="176" width="380" height="150" rx="14" fill="#FFFFFF" stroke="#DDE6E1" stroke-width="1.5"/>
+  <rect x="466" y="190" width="4" height="16" rx="2" fill="#0E6E5E"/>
+  <text x="478" y="202" class="t-card">Postura Correcta</text>
 
-  <!-- ========== ZONA DE ALCANCE ========== -->
-  <rect x="530" y="280" width="270" height="100" rx="12" fill="#eef3f8" stroke="#3498db" stroke-width="1"/>
-  <text x="665" y="305" font-size="14" font-weight="700" fill="#2980b9" text-anchor="middle">Zonas de Alcance</text>
-  <text x="550" y="330" font-size="11" fill="#2c3e50">🟢 Primaria: 15-25 cm — Instrumental más usado</text>
-  <text x="550" y="350" font-size="11" fill="#2c3e50">🟡 Secundaria: 25-45 cm — Uso frecuente</text>
-  <text x="550" y="370" font-size="11" fill="#2c3e50">🔴 Terciaria: >45 cm — Uso ocasional</text>
+  <text x="478" y="226" class="t-ok">✓ Espalda recta con soporte lumbar</text>
+  <text x="478" y="248" class="t-ok">✓ Codos flexionados 90-100°</text>
+  <text x="478" y="270" class="t-ok">✓ Muñecas en posición neutra</text>
+  <text x="478" y="292" class="t-ok">✓ Pies apoyados en el suelo</text>
+  <text x="478" y="314" class="t-bad">✗ Flexión del cuello &gt; 20°</text>
+  <text x="672" y="314" class="t-bad">✗ Giros bruscos del tronco</text>
 
-  <!-- ========== ILUMINACIÓN ========== -->
-  <rect x="530" y="395" width="270" height="45" rx="8" fill="#fff9e6" stroke="#f1c40f" stroke-width="1"/>
-  <text x="665" y="418" font-size="11" fill="#2c3e50" text-anchor="middle">💡 Lámpara: 25,000-30,000 lux · Ambiental: ≥500 lux</text>
-  <text x="665" y="433" font-size="10" fill="#5d6d7e" text-anchor="middle">Temperatura: 5,000-5,500K (luz blanca neutra)</text>
+  <!-- Card 3: Iluminación y lesiones -->
+  <rect x="448" y="336" width="380" height="134" rx="14" fill="#FFFFFF" stroke="#DDE6E1" stroke-width="1.5"/>
+  <rect x="466" y="350" width="4" height="16" rx="2" fill="#0E6E5E"/>
+  <text x="478" y="362" class="t-card">Iluminación y Lesiones</text>
 
-  <!-- ========== DIMENSIONES ========== -->
-  <text x="280" y="370" font-size="10" fill="#5d6d7e" text-anchor="middle">Altura sillón: 40-55 cm</text>
-  <text x="280" y="385" font-size="10" fill="#5d6d7e" text-anchor="middle">Taburete: base 5 ruedas, respaldo lumbar</text>
-  <text x="280" y="400" font-size="10" fill="#5d6d7e" text-anchor="middle">Sin reposabrazos</text>
+  <text x="478" y="388" class="t-label">Lámpara: 25,000-30,000 lux</text>
+  <text x="478" y="408" class="t-label">Ambiental: ≥ 500 lux</text>
+  <text x="478" y="428" class="t-label">Temperatura: 5,000-5,500K</text>
+  <text x="478" y="448" class="t-label">Luz blanca neutra</text>
 
-  <!-- ========== LMS ========== -->
-  <rect x="10" y="330" width="200" height="100" rx="10" fill="#fdedec" stroke="#e74c3c" stroke-width="1"/>
-  <text x="110" y="355" font-size="12" font-weight="700" fill="#e74c3c" text-anchor="middle">Lesiones más frecuentes</text>
-  <text x="22" y="375" font-size="10" fill="#2c3e50">Lumbalgia: 60-70%</text>
-  <text x="22" y="390" font-size="10" fill="#2c3e50">Cervicalgia: 40-60%</text>
-  <text x="22" y="405" font-size="10" fill="#2c3e50">Tendinitis: 20-40%</text>
-  <text x="22" y="420" font-size="10" fill="#2c3e50">Túnel carpiano: 10-15%</text>
+  <text x="690" y="388" class="t-label" font-weight="700" fill="#B42318">Lesiones frecuentes</text>
+  <text x="690" y="408" class="t-label">Lumbalgia: 60-70%</text>
+  <text x="690" y="428" class="t-label">Cervicalgia: 40-60%</text>
+  <text x="690" y="448" class="t-label">Tendinitis: 20-40%</text>
+  <text x="690" y="468" class="t-label">Túnel carpiano: 10-15%</text>
 </svg>
