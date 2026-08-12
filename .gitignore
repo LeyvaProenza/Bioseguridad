@@ -4,3 +4,6 @@ extra/
 node_modules/
 .mimocode/
 _dream_query*.py
+
+# Los PNG del sitio (img/) deben poder versionarse
+!*.png
