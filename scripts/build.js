@@ -10,7 +10,7 @@ const pages = JSON.parse(fs.readFileSync(path.join(__dirname, 'pages.json'), 'ut
 
 // Load partials
 const partials = {};
-for (const name of ['head', 'sidebar', 'topbar', 'overlay', 'page-header', 'unit-nav']) {
+for (const name of ['head', 'sidebar', 'topbar', 'overlay', 'unit-nav']) {
   partials[name] = fs.readFileSync(path.join(TEMPLATES, `${name}.html`), 'utf-8');
 }
 
