@@ -1,283 +1,347 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unidad 3: Salud Ocupacional y Ergonomía</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Unidad 3 del curso de Bioseguridad en Odontología — Salud ocupacional, prevención de riesgos y ergonomía odontológica.">
+<meta name="color-scheme" content="light dark">
+<title>Unidad 3: Salud Ocupacional y Ergonomía</title>
+<script>!function(){try{const e=localStorage.getItem('theme');if('dark'===e||!e&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.classList.add('dark-mode')}catch(e){}}();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
 </head>
-<body>
-  <aside class="sidebar" id="sidebar">
-    <div class="sidebar-header">
-      <h1>Bioseguridad y Salud Ocupacional</h1>
-      <div class="subtitle">Odontología · 3er Semestre</div>
-    </div>
-    <nav>
+<body data-unit="u3">
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <h1>Bioseguridad y Salud Ocupacional</h1>
+    <div class="subtitle">Odontología · 3er Semestre</div>
+  </div>
+  <nav>
+    <ul>
+      <li>
+        <a href="../index.html">
+          <span class="unit-icon special" aria-hidden="true">🏠</span> Inicio
+        </a>
+      </li>
+      <li>
+        <a href="#" class="toggle-unit" data-unit="1">
+          <span class="unit-icon u1">1</span>
+          Generalidades de la Bioseguridad
+          <span class="chevron">▶</span>
+        </a>
+        <ul class="subtopics" id="sub-1">
+          <li><a href="../pages/unidad1.html#s1-1">1.1 Introducción a la Bioseguridad</a></li>
+          <li><a href="../pages/unidad1.html#s1-2">1.2 Equipo de Protección Personal</a></li>
+          <li><a href="../pages/unidad1.html#s1-3">1.3 Selección del EPP · Lavado de Manos</a></li>
+          <li><a href="../pages/unidad1.html#s1-4">1.4 Accidentes e Incidentes</a></li>
+          <li><a href="../pages/unidad1.html#s1-5">1.5 Bioseguridad en Radiología</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#" class="toggle-unit" data-unit="2">
+          <span class="unit-icon u2">2</span>
+          Asepsia y Antisepsia
+          <span class="chevron">▶</span>
+        </a>
+        <ul class="subtopics" id="sub-2">
+          <li><a href="../pages/unidad2.html#s2-1">2.1 Introducción a la Asepsia</a></li>
+          <li><a href="../pages/unidad2.html#s2-2">2.2 Microorganismos y Esterilización</a></li>
+          <li><a href="../pages/unidad2.html#s2-3">2.3 Manejo de Residuos</a></li>
+          <li><a href="../pages/unidad2.html#s2-4">2.4 Antisepsia Personal y del Paciente</a></li>
+          <li><a href="../pages/unidad2.html#s2-5">2.5 Barreras de Protección</a></li>
+          <li><a href="../pages/unidad2.html#s2-6">2.6 Evaluación de Prácticas Seguras</a></li>
+          <li><a href="../pages/unidad2.html#s2-7">2.7 Casos de Estudio</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#" class="toggle-unit active" data-unit="3">
+          <span class="unit-icon u3">3</span>
+          Salud Ocupacional y Ergonomía
+          <span class="chevron open">▶</span>
+        </a>
+        <ul class="subtopics open" id="sub-3">
+          <li><a href="../pages/unidad3.html#s3-1">3.1 Introducción a la Salud Ocupacional</a></li>
+          <li><a href="../pages/unidad3.html#s3-2">3.2 Prevención de Riesgos</a></li>
+          <li><a href="../pages/unidad3.html#s3-3">3.3 Ergonomía Odontológica</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#" class="toggle-unit" data-unit="4">
+          <span class="unit-icon u4">4</span>
+          Protocolos y Normativa
+          <span class="chevron">▶</span>
+        </a>
+        <ul class="subtopics" id="sub-4">
+          <li><a href="../pages/unidad4.html#s4-1">4.1 Protocolos de Ergonomía</a></li>
+          <li><a href="../pages/unidad4.html#s4-2">4.2 Normativas Legales</a></li>
+          <li><a href="../pages/unidad4.html#s4-3">4.3 Reglamento del MSP</a></li>
+          <li><a href="../pages/unidad4.html#s4-4">4.4 Kit Púrpura y Profilaxis Post-Exposición</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="../quizzes.html">
+          <span class="unit-icon special" aria-hidden="true">📝</span> Quizzes
+        </a>
+      </li>
+      <li>
+        <a href="../glossary.html">
+          <span class="unit-icon special" aria-hidden="true">📖</span> Glosario
+        </a>
+      </li>
+    </ul>
+  </nav>
+</aside>
+
+
+<div class="overlay" id="overlay"></div>
+
+
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+<main id="main-content">
+<div class="topbar">
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  <div class="breadcrumb">Inicio / <span>Unidad 3</span></div>
+  <button class="theme-toggle" id="themeToggle" aria-label="Cambiar modo oscuro/claro"></button>
+</div>
+
+
+  <div class="content">
+<div class="page-header">
+  <span class="unit-tag u3">Unidad 3</span>
+  <h1>Salud Ocupacional y Ergonomía Odontológica</h1>
+</div>
+
+<nav class="page-toc" id="pageToc" aria-label="Contenido de esta unidad"></nav>
+
+<div class="topic-section" id="s3-1">
+  <div class="topic-header">
+    <div class="topic-num u3">3.1</div>
+    <h2>Introducción a la Salud Ocupacional</h2>
+    <span class="toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <div class="topic-content">
+      <div class="definition"><strong>Salud Ocupacional (OMS):</strong> Rama de la salud pública dedicada a promover y mantener el más alto grado de bienestar físico, mental y social de los trabajadores en todas las ocupaciones. Incluye la prevención de enfermedades laborales, la protección contra riesgos y la adaptación del trabajo a las capacidades humanas.</div>
+
+      <p>En odontología, la salud ocupacional adquiere especial relevancia porque los profesionales están expuestos simultáneamente a riesgos biológicos (sangre, saliva, aerosoles), químicos (amalgama, formaldehído), físicos (radiaciones, ruido), ergonómicos (posturas mantenidas) y psicosociales (estrés, burnout). Esta combinación de factores hace que la prevención sea un componente esencial de la práctica odontológica.</p>
+
+      <h3>Marco legal en Ecuador</h3>
       <ul>
-        <li><a href="../index.html"><span class="unit-icon special">🏠</span> Inicio</a></li>
-        <li>
-          <a href="#" class="toggle-unit" data-unit="1">
-            <span class="unit-icon u1">1</span> Generalidades de la Bioseguridad
-            <span class="chevron">▶</span>
-          </a>
-          <ul class="subtopics" id="sub-1">
-            <li><a href="unidad1.html#s1-1">1.1 Introducción a la Bioseguridad</a></li>
-            <li><a href="unidad1.html#s1-2">1.2 Equipo de Protección Personal</a></li>
-            <li><a href="unidad1.html#s1-3">1.3 Selección del EPP · Lavado de Manos</a></li>
-            <li><a href="unidad1.html#s1-4">1.4 Accidentes e Incidentes</a></li>
-          </ul>
-        </li>
-        <li>
-          <a href="#" class="toggle-unit" data-unit="2">
-            <span class="unit-icon u2">2</span> Asepsia y Antisepsia
-            <span class="chevron">▶</span>
-          </a>
-          <ul class="subtopics" id="sub-2">
-            <li><a href="unidad2.html#s2-1">2.1 Introducción a la Asepsia</a></li>
-            <li><a href="unidad2.html#s2-2">2.2 Microorganismos y Esterilización</a></li>
-            <li><a href="unidad2.html#s2-3">2.3 Manejo de Residuos</a></li>
-            <li><a href="unidad2.html#s2-4">2.4 Antisepsia Personal y del Paciente</a></li>
-            <li><a href="unidad2.html#s2-5">2.5 Barreras de Protección</a></li>
-            <li><a href="unidad2.html#s2-6">2.6 Evaluación de Prácticas Seguras</a></li>
-            <li><a href="unidad2.html#s2-7">2.7 Casos de Estudio</a></li>
-          </ul>
-        </li>
-        <li>
-          <a href="#" class="toggle-unit" data-unit="3">
-            <span class="unit-icon u3">3</span> Salud Ocupacional y Ergonomía
-            <span class="chevron">▶</span>
-          </a>
-          <ul class="subtopics open" id="sub-3">
-            <li><a href="#s3-1">3.1 Introducción a la Salud Ocupacional</a></li>
-            <li><a href="#s3-2">3.2 Prevención de Riesgos</a></li>
-            <li><a href="#s3-3">3.3 Ergonomía Odontológica</a></li>
-          </ul>
-        </li>
-        <li>
-          <a href="#" class="toggle-unit" data-unit="4">
-            <span class="unit-icon u4">4</span> Protocolos y Normativa
-            <span class="chevron">▶</span>
-          </a>
-          <ul class="subtopics" id="sub-4">
-            <li><a href="unidad4.html#s4-1">4.1 Protocolos de Ergonomía</a></li>
-            <li><a href="unidad4.html#s4-2">4.2 Normativas Legales</a></li>
-            <li><a href="unidad4.html#s4-3">4.3 Reglamento del MSP</a></li>
-            <li><a href="unidad4.html#s4-4">4.4 Protocolo y Código Púrpura</a></li>
-          </ul>
-        </li>
-        <li><a href="../quizzes.html"><span class="unit-icon special">📝</span> Quiz</a></li>
-        <li><a href="../glossary.html"><span class="unit-icon special">📖</span> Glosario</a></li>
+        <li><strong>Constitución de la República (2008):</strong> Art. 326, numeral 5 — derecho a desarrollar las labores en un ambiente adecuado y propicio que garantice la salud, integridad, seguridad, higiene y bienestar. Este artículo eleva la seguridad laboral a categoría de derecho fundamental.</li>
+        <li><strong>Ley Orgánica de Salud (Ley 67, R.O. Suplemento 423, 2006):</strong> Regula la bioseguridad (Arts. 6.14 y 64) y la gestión de desechos de los establecimientos de salud (Arts. 96-107).</li>
+        <li><strong>Decreto Ejecutivo 2393 (R.O. 565, 1986) — Reglamento de Seguridad y Salud de los Trabajadores y Mejoramiento del Medio Ambiente de Trabajo:</strong> Instrumento normativo más específico. Obliga a: evaluación de riesgos (periódica y documentada), plan de prevención, capacitación continua, investigación de accidentes e incidentes, comités de SST, vigilancia médica y registros de seguridad.</li>
+        <li><strong>Resolución C.D. 513 del IESS (R.O. Edición Especial 632, 2016) — Reglamento del Seguro General de Riesgos del Trabajo:</strong> Regula la prevención, los accidentes de trabajo, las enfermedades profesionales y las prestaciones del seguro.</li>
+        <li><strong>Normas del MSP:</strong> Protocolos de bioseguridad, reglamento de residuos y normas técnicas específicas para establecimientos de salud.</li>
       </ul>
-    </nav>
-  </aside>
 
-  <div class="overlay" id="overlay"></div>
+      <h3>Cinco grupos de riesgo en odontología</h3>
+      <p>Los riesgos ocupacionales se agrupan en cinco categorías: biológico, químico, físico, ergonómico y psicosocial. Su descripción detallada se desarrolla en la <a href="unidad1.html#s1-1">Unidad 1 — Generalidades de la Bioseguridad</a>; aquí nos centramos en su evaluación y control.</p>
 
-  <div class="main">
-    <div class="topbar">
-      <button class="menu-toggle" id="menuToggle">☰</button>
-      <div class="breadcrumb">Inicio / <span>Unidad 3</span></div>
-    </div>
+      <h3>Evaluación de riesgos y su impacto en la salud del personal</h3>
+      <p>La evaluación de riesgos es un proceso que identifica los peligros, estima la magnitud del riesgo y establece prioridades de intervención. En odontología, debe ser periódica y documentada, como exige el Decreto Ejecutivo 2393.</p>
 
-    <div class="content">
-      <div class="page-header">
-        <span class="unit-tag" style="background:#f39c12;">Unidad 3</span>
-        <h1>Salud Ocupacional y Ergonomía Odontológica</h1>
-      </div>
+      <ul>
+        <li><strong>Método:</strong> Se utiliza la fórmula Riesgo = Probabilidad × Consecuencia. La probabilidad evalúa la frecuencia de exposición y la cantidad de agentes involucrados. La consecuencia evalúa la severidad del daño.</li>
+        <li><strong>Escala de probabilidad (1-5):</strong> 1 = Muy improbable (exposición ocasional), 2 = Improbable, 3 = Posible (exposición periódica), 4 = Probable (exposición frecuente), 5 = Muy probable (exposición diaria).</li>
+        <li><strong>Escala de consecuencia (1-5):</strong> 1 = Sin efecto, 2 = Leve (molestia temporal), 3 = Moderada (lesión reversible), 4 = Grave (lesión irreversible), 5 = Muy grave (muerte o incapacidad permanente).</li>
+        <li><strong>Nivel de riesgo:</strong> Bajo (1-4), Medio (5-9), Alto (10-15), Muy alto (16-25). Los riesgos altos y muy altos requieren acción inmediata.</li>
+      </ul>
 
-      <!-- ===== 3.1 INTRODUCCIÓN ===== -->
-      <div class="topic-section" id="s3-1">
-        <div class="topic-header">
-          <div class="topic-num" style="background:#f39c12;">3.1</div>
-          <h2>Introducción a la Salud Ocupacional</h2>
-          <span class="toggle">▼</span>
-        </div>
-        <div class="topic-body">
-          <div class="topic-content">
-            <div class="definition"><strong>Salud Ocupacional (OMS):</strong> Rama de la salud pública dedicada a promover y mantener el más alto grado de bienestar físico, mental y social de los trabajadores en todas las ocupaciones. Incluye la prevención de enfermedades laborales, la protección contra riesgos y la adaptación del trabajo a las capacidades humanas.</div>
+      <p>El impacto en la salud del personal odontológico se manifiesta en varias áreas:</p>
+      <ul>
+        <li><strong>Físico:</strong> Enfermedades infecciosas ocupacionales, lesiones musculoesqueléticas, pérdida auditiva por ruido, dermatitis por sustancias químicas.</li>
+        <li><strong>Psicológico:</strong> Estrés crónico, ansiedad ante exposiciones, temor a contagio, burnout.</li>
+        <li><strong>Económico:</strong> Días de incapacidad, costos de tratamiento post-exposición, primas de seguros.</li>
+        <li><strong>Laboral:</strong> Reducción de productividad, absentismo, rotación de personal.</li>
+      </ul>
 
-            <p>En odontología, la salud ocupacional adquiere especial relevancia porque los profesionales están expuestos simultáneamente a riesgos biológicos (sangre, saliva, aerosoles), químicos (amalgama, formaldehído), físicos (radiaciones, ruido), ergonómicos (posturas mantenidas) y psicosociales (estrés, burnout). Esta combinación de factores hace que la prevención sea un componente esencial de la práctica odontológica.</p>
-
-            <h3>Marco legal en Ecuador</h3>
-            <ul>
-              <li><strong>Constitución de la República (2008):</strong> Art. 328 — derecho al trabajo en condiciones dignas, justas y adecuadas, en un ambiente sano y seguro. Este artículo eleva la seguridad laboral a categoría de derecho fundamental.</li>
-              <li><strong>Ley Orgánica de Seguridad y Salud en el Trabajo:</strong> Establece las obligaciones del empleador (proporcionar EPP, capacitar, investigar accidentes) y los derechos del trabajador (capacitación continua, protección, atención inmediata ante accidentes).</li>
-              <li><strong>DS-2013 (Reglamento de SST):</strong> Instrumento normativo más específico. Obliga a: evaluación de riesgos (periódica y documentada), plan de prevención, capacitación continua, investigación de accidentes e incidentes, comités de SST, vigilancia médica y registros de seguridad.</li>
-              <li><strong>Acuerdos Ministeriales del MSP:</strong> Protocolos de bioseguridad, reglamento de residuos, Kit Púrpura y normas técnicas específicas para establecimientos de salud.</li>
-            </ul>
-
-            <h3>Cinco grupos de riesgo en odontología</h3>
-            <ul>
-              <li><strong>Riesgo biológico:</strong> La categoría más conocida. Incluye exposición a sangre, saliva, aerosoles intraorales y fluidos corporales. Los agentes más relevantes son HBV (6-30% de transmisión por pinchazo sin vacuna), HCV (1.8%, sin vacuna), HIV (0.3%), virus del Herpes Simple y Mycobacterium tuberculosis. Los aerosoles del turbine dental alcanzan 2 metros y quedan suspendidos hasta 60 minutos.</li>
-              <li><strong>Riesgo químico:</strong> La amalgama dental contiene mercurio; los vapores son neurotóxicos y se acumulan en el organismo. El formaldehído, en fijadores y formocresol, es cancerígeno. También hay solventes orgánicos (cloroformo, xileno), ácidos grabadores (ácido fosfórico al 37%), resinas compuestas y monómeros de metil metacrilato.</li>
-              <li><strong>Riesgo físico:</strong> Radiaciones ionizantes de rayos X intraorales y panorámicas (requieren delantal de plomo y collar tiroideo), ruido del turbine dental (más de 80 decibelios, por encima del límite seguro de 85 dB/8h según OSHA), vibración de piezas de mano (puede causar síndrome de Raynaud), pinchazos con agujas (80% de accidentes) y descargas eléctricas.</li>
-              <li><strong>Riesgo ergonómico:</strong> Posturas estáticas durante procedimientos largos, movimientos repetitivos de muñeca y dedos (especialmente en endodoncia y operatoria), alcances forzados fuera de la zona de trabajo, vibración de cuerpo entero y falta de pausas activas.</li>
-              <li><strong>Riesgo psicosocial:</strong> Estrés laboral por exceso de demanda, síndrome de desgaste profesional (burnout), conflictos interpersonales, violencia laboral (agresiones físicas o verbales), sobrecarga cognitiva en procedimientos de alta precisión y conflicto trabajo-familia por horarios prolongados.</li>
-            </ul>
-
-            <h3>Evaluación de riesgos y su impacto en la salud del personal</h3>
-            <p>La evaluación de riesgos es un proceso que identifica los peligros, estima la magnitud del riesgo y establece prioridades de intervención. En odontología, debe ser periódica y documentada, como exige el DS-2013.</p>
-
-            <ul>
-              <li><strong>Método:</strong> Se utiliza la fórmula Riesgo = Probabilidad × Consecuencia. La probabilidad evalúa la frecuencia de exposición y la cantidad de agentes involucrados. La consecuencia evalúa la severidad del daño.</li>
-              <li><strong>Escala de probabilidad (1-5):</strong> 1 = Muy improbable (exposición ocasional), 2 = Improbable, 3 = Posible (exposición periódica), 4 = Probable (exposición frecuente), 5 = Muy probable (exposición diaria).</li>
-              <li><strong>Escala de consecuencia (1-5):</strong> 1 = Sin efecto, 2 = Leve (molestia temporal), 3 = Moderada (lesión reversible), 4 = Grave (lesión irreversible), 5 = Muy grave (muerte o incapacidad permanente).</li>
-              <li><strong>Nivel de riesgo:</strong> Bajo (1-4), Medio (5-9), Alto (10-15), Muy alto (16-25). Los riesgos altos y muy altos requieren acción inmediata.</li>
-            </ul>
-
-            <p>El impacto en la salud del personal odontológico se manifiesta en varias áreas:</p>
-            <ul>
-              <li><strong>Físico:</strong> Enfermedades infecciosas ocupacionales, lesiones musculoesqueléticas, pérdida auditiva por ruido, dermatitis por sustancias químicas.</li>
-              <li><strong>Psicológico:</strong> Estrés crónico, ansiedad ante exposiciones, temor a contagio, burnout.</li>
-              <li><strong>Económico:</strong> Días de incapacidad, costos de tratamiento post-exposición, primas de seguros.</li>
-              <li><strong>Laboral:</strong> Reducción de productividad, absentismo, rotación de personal.</li>
-            </ul>
-
-            <p>La documentación de la evaluación de riesgos debe incluir: identificación del peligro, valoración del riesgo, medidas de control propuestas, responsable de implementación y fecha de revisión. Este registro es obligatorio según el DS-2013 y debe estar disponible para inspección.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== 3.2 PREVENCIÓN ===== -->
-      <div class="topic-section" id="s3-2">
-        <div class="topic-header">
-          <div class="topic-num" style="background:#f39c12;">3.2</div>
-          <h2>Prevención de Riesgos</h2>
-          <span class="toggle">▼</span>
-        </div>
-        <div class="topic-body">
-          <div class="topic-content">
-            <h3>Protocolo ante Accidentes de Exposición Ocupacional (AEE)</h3>
-            <img src="../img/kit-purpura-pasos.svg" alt="Protocolo ante AEE" style="width:100%;max-width:750px;margin:10px auto;display:block;">
-
-            <p>Cuando ocurre un AEE (pinchazo, salpicadura en mucosas o contacto con piel lesionada), se debe seguir este protocolo de atención inmediata:</p>
-
-            <ol>
-              <li><strong>Contener:</strong> En caso de pinchazo, no exprimir la herida porque puede aumentar la cantidad de sangre contaminada que ingresa al organismo. Dejar sangrar libremente durante 1-2 minutos para que la sangre arrastre los microorganismos hacia el exterior. Lavar con abundante agua y jabón. Si la exposición fue en mucosas oculares, irrigar con solución salina estéril durante al menos 15 minutos.</li>
-              <li><strong>Reportar:</strong> Notificar inmediatamente al supervisor responsable. Documentar en el formato oficial de reporte de AEE, registrando: fecha, hora, tipo de exposición (pinchazo, salpicadura, contacto con mucosa), fuente (paciente conocido o desconocido), vía de transmisión y medidas inmediatas tomadas.</li>
-              <li><strong>Evaluar:</strong> Identificar al paciente fuente (si es posible) y solicitar su consentimiento para pruebas serológicas de HIV, HBV y HCV. Evaluar la profundidad de la herida y el volumen de exposición.</li>
-              <li><strong>Kit Púrpura (PEP):</strong> Iniciar profilaxis post-exposición dentro de las primeras 72 horas, idealmente en las primeras 2 horas. La eficacia disminuye significativamente después de 72 horas.</li>
-              <li><strong>Seguimiento:</strong> Serología basal (inmediata), y controles a los 3, 6 y 12 meses. Para HIV, seguimiento hasta 18 meses.</li>
-            </ol>
-
-            <h3>Kit Púrpura — Medicamentos profilácticos</h3>
-            <div class="definition"><strong>Kit Púrpura:</strong> Paquete de medicamentos antirretrovirales y profilácticos del MSP Ecuador que debe administrarse al personal que sufre un AEE. Su nombre proviene del color púrpura de los contenedores de residuos infecciosos.</div>
-
-            <ul>
-              <li><strong>Para HIV:</strong> Tenofovir (300 mg/día) + Emtricitabina (200 mg/día) + Raltegravir (400 mg cada 12 horas) durante 28 días. La adherencia al tratamiento es crucial.</li>
-              <li><strong>Para Hepatitis B:</strong> Si el trabajador no tiene anticuerpos protectores (anti-HBs < 10 mUI/mL), se administra Inmunoglobulina Anti-Hepatitis B (HBIG) y se inicia o refuerza el esquema de vacunación.</li>
-              <li><strong>Para Hepatitis C:</strong> No existe profilaxis disponible. El manejo se limita al seguimiento serológico a los 3, 6 y 12 meses.</li>
-            </ul>
-
-            <h3>Vacunación del personal odontológico</h3>
-            <ul>
-              <li><strong>Hepatitis B (OBLIGATORIA):</strong> Esquema de 3 dosis (0, 1 y 6 meses) con vacuna recombinante de antígeno de superficie (HBsAg). Después del esquema, se debe verificar la seroconversión: anti-HBs ≥ 10 mUI/mL. El riesgo de contagio por pinchazo con sangre HBV+ sin vacuna es del 6-30%.</li>
-              <li><strong>Influenza:</strong> Vacuna anual, preferiblemente antes de la temporada de invierno (marzo-abril en Ecuador).</li>
-              <li><strong>Tétanos-difteria (Td):</strong> Refuerzo cada 10 años.</li>
-              <li><strong>Otras según riesgo:</strong> Sarampión, rubéola, varicela, COVID-19.</li>
-            </ul>
-
-            <h3>Emergencias médicas en el consultorio dental</h3>
-            <img src="../img/emergencias-consultorio.svg" alt="Emergencias en el consultorio dental" style="width:100%;max-width:750px;margin:10px auto;display:block;">
-            <ul>
-              <li><strong>Síncope (50-60% de emergencias):</strong> Desmayo causado por miedo, ansiedad, anestesia local o posición supina prolongada. Manejo: posición de Trendelenburg (decúbito supino con piernas elevadas 15-30°), oxígeno, compresión firme en puntos de presión (esternón, ángulo de la mandíbula), monitoreo de signos vitales.</li>
-              <li><strong>Reacción anafiláctica:</strong> Emergencia potencialmente mortal por anestésicos locales, antibióticos u otros medicamentos. Signos: urticaria, edema de glotis, hipotensión, broncoespasmo. Tratamiento: epinefrina (adrenalina) 0.01-0.05 mg/kg IM en tercio medio del muslo, repetir cada 5-15 min. Solicitar ayuda de emergencia, oxígeno a alto flujo, posición semifowler.</li>
-              <li><strong>Paro cardiorrespiratorio (PCR):</strong> Secuencia de RCP: 30 compresiones torácicas (100-120/min, profundidad 5-6 cm) intercaladas con 2 ventilaciones de rescate. Usar DEA (Desfibrilador Externo Automático) si está disponible. Mantener hasta llegada del equipo de emergencia.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- ===== 3.3 ERGONOMÍA ===== -->
-      <div class="topic-section" id="s3-3">
-        <div class="topic-header">
-          <div class="topic-num" style="background:#f39c12;">3.3</div>
-          <h2>Ergonomía Odontológica</h2>
-          <span class="toggle">▼</span>
-        </div>
-        <div class="topic-body">
-          <div class="topic-content">
-            <div class="definition"><strong>Ergonomía:</strong> Del griego "ergon" (trabajo) y "nomos" (ley). Estudia la relación entre el ser humano y su entorno laboral, buscando mejorar el bienestar del trabajador y la eficiencia del sistema. En odontología, entre el 60% y 80% de los profesionales sienten dolor musculoesquelético durante su carrera.</div>
-
-            <h3>Cinco principios ergonómicos</h3>
-            <ul>
-              <li><strong>1. Diseñar para las capacidades humanas:</strong> El puesto de trabajo debe adaptarse al trabajador, no al revés. Esto implica ajustar la altura del sillón, la posición del instrumental y la iluminación según las necesidades individuales.</li>
-              <li><strong>2. Eliminar peligros en la fuente:</strong> Rediseñar herramientas y procesos para minimizar riesgos ergonómicos antes de que ocurran, en lugar de depender solo de la capacitación del trabajador.</li>
-              <li><strong>3. Facilitar adaptación:</strong> Ajustes individuales del equipo según cada odontólogo (altura del taburete, ángulo de la lámpara, posición del instrumental).</li>
-              <li><strong>4. Compensar límites:</strong> Uso de tecnología asistiva cuando la postura ideal no es alcanzable (microscopios, cámaras intraorales, sistemas de succión mejorados).</li>
-              <li><strong>5. Soluciones prácticas:</strong> Cada intervención debe ser factible en el contexto específico del consultorio dental.</li>
-            </ul>
-
-            <h3>Diseño ergonómico del consultorio dental</h3>
-            <img src="../img/ergonomia-consultorio.svg" alt="Diseño ergonómico del consultorio" style="width:100%;max-width:750px;margin:10px auto;display:block;">
-
-            <ul>
-              <li><strong>Sillón del paciente:</strong> Altura ajustable de 40 a 55 cm. Para maxilar inferior, posición baja (40-45 cm); para maxilar superior, posición alta (50-55 cm). Inclinación del respaldo: 15-30° para maxilar inferior.</li>
-              <li><strong>Taburete del odontólogo:</strong> Base de 5 ruedas para estabilidad y movilidad. Ajuste neumático de altura. Respaldo lumbar ajustable en altura y profundidad. Sin reposabrazos para facilitar el acercamiento al paciente. Posición: ligeramente por encima del nivel del sillón del paciente.</li>
-              <li><strong>Zonas de alcance:</strong> Zona primaria (15-25 cm): instrumental más utilizado (explorador, espejo, sonda). Zona secundaria (25-45 cm): instrumental de uso frecuente. Zona terciaria (>45 cm): uso ocasional.</li>
-              <li><strong>Iluminación:</strong> Lámpara operatoria: 25,000-30,000 lux en el punto de trabajo, temperatura de color 5,000-5,500K (luz blanca neutra). Iluminación ambiental: ≥500 lux. Ángulo de iluminación: 60-80° para evitar sombras.</li>
-            </ul>
-
-            <h3>Lesiones musculoesqueléticas más frecuentes</h3>
-            <img src="../img/lesiones-lms.svg" alt="Lesiones musculoesqueléticas en odontología" style="width:100%;max-width:750px;margin:10px auto;display:block;">
-            <ul>
-              <li><strong>Lumbalgia mecánica (60-70%):</strong> La más prevalente. Afecta los discos L4-L5 y L5-S1. La postura sentada genera presión intradiscal 40% mayor que la de pie, y la flexión del tronco la incrementa en un 90%. Prevención: soporte lumbar, ajuste de altura, pausas cada 60-90 minutos.</li>
-              <li><strong>Cervicalgia (40-60%):</strong> Causada por la flexión lateral y anterior sostenida del cuello para ver el campo de trabajo, sobre todo en molares posteriores. Músculos afectados: trapecio superior, esternocleidomastoideo, escalenos. Se agrava con iluminación deficiente.</li>
-              <li><strong>Tendinitis (20-40%):</strong> Tendinitis del manguito rotador (elevación del brazo) y tendinitis de De Quervain (pulgar, por movimientos de presión-giro). Común en odontólogos con muchas restauraciones y endodoncias.</li>
-              <li><strong>Síndrome del túnel carpiano (10-15%):</strong> Compresión del nervio mediano en el canal carpiano. Se manifiesta con hormigueo, entumecimiento y dolor en pulgar, índice y medio. Puede ser incapacitante sin tratamiento.</li>
-            </ul>
-
-            <h3>Protocolo de estiramientos pre-clínica (5 minutos)</h3>
-            <ol>
-              <li><strong>Rotación de cuello:</strong> 10 rotaciones lentas por lado. Relaja los músculos cervicales y mejora la movilidad.</li>
-              <li><strong>Inclinación lateral del cuello:</strong> Mantener 15 segundos por lado. Estira el trapecio superior.</li>
-              <li><strong>Elevación de hombros:</strong> 10 repeticiones. Eleva los hombros hacia las orejas y suelta. Libera tensión en trapecios.</li>
-              <li><strong>Rotación de hombros:</strong> 10 hacia adelante y 10 hacia atrás. Moviliza la articulación glenohumeral.</li>
-              <li><strong>Extensión de muñecas:</strong> Mantener 15 segundos por lado. Estira flexores y extensores del antebrazo.</li>
-              <li><strong>Apertura y cierre de manos:</strong> 10 repeticiones. Abre y cierra los puños vigorosamente. Mejora la circulación en las extremidades superiores.</li>
-              <li><strong>Rotación de tronco:</strong> 10 repeticiones por lado. Moviliza la columna vertebral y alivia la tensión lumbar.</li>
-            </ol>
-
-            <div class="highlight">Regla 20-20-20: Cada 20 minutos, mirar un objeto a 6 metros durante 20 segundos. Pausas activas de 5-10 minutos cada 60-90 minutos.</div>
-
-            <div class="definition"><strong>Modelo de Demanda-Control-Soporte de Karasek:</strong> El estrés laboral más dañino aparece cuando hay alta demanda (exceso de pacientes, presión de tiempo), bajo control (poca autonomía, ritmo impuesto) y bajo soporte social (aislamiento, falta de apoyo). Este perfil se asocia con más riesgo de trastornos musculoesqueléticos, enfermedad cardiovascular, burnout y absentismo.</div>
-
-            <h3>Herramientas y accesorios ergonómicos</h3>
-            <ul>
-              <li><strong>Microscopio dental:</strong> Permite trabajar sin inclinar el cuello, manteniendo postura ergonómica. Reduce la fatiga visual y mejora la precisión en endodoncia y operatoria.</li>
-              <li><strong>Cámara intraoral:</strong> Proyecta la imagen del campo de trabajo en un monitor, evitando que el odontólogo se incline. Reduce la flexión del cuello en un 60-80%.</li>
-              <li><strong>Sistemas de succión de alta eficiencia:</strong> Reducen la necesidad de aspiración manual y mantienen el campo de trabajo limpio sin esfuerzo adicional del operador.</li>
-              <li><strong>Instrumental ergonómico:</strong> Mangos con mayor diámetro (para reducir la fuerza de prensión), superficies antideslizantes, diseño que minimiza la desviación cubital de la muñeca.</li>
-              <li><strong>Aspiradores de mano improved:</strong> Diseñados con agarre neutral para reducir la carga sobre los músculos del antebrazo.</li>
-              <li><strong>Soportes para pies:</strong> Reposapiés ajustables que mantienen los muslos paralelos al suelo y reducen la presión lumbar.</li>
-            </ul>
-
-            <h3>Capacitación, concienciación e investigación en ergonomía</h3>
-            <ul>
-              <li><strong>Programas de capacitación:</strong> Talleres prácticos sobre posturas correctas, uso de herramientas ergonómicas, técnicas de estiramiento. Al inicio de la formación y refrescados periódicamente.</li>
-              <li><strong>Evaluación y mejora continua:</strong> Aplicación periódica del cuestionario NORDIC y herramientas RULA/REBA para detectar cambios en la prevalencia de LMS. Los resultados se revisan en reuniones de equipo y se traducen en acciones correctivas.</li>
-              <li><strong>Casos de estudio:</strong> Análisis de casos de odontólogos con lesiones por malas prácticas ergonómicas, identificando factores de riesgo e intervenciones efectivas.</li>
-              <li><strong>Investigación y avances:</strong> La ergonomía odontológica evoluciona constantemente. Los avances incluyen sillas con tecnología de memoria, sistemas de posicionamiento robótico, herramientas con retroalimentación de fuerza, y estudios epidemiológicos sobre LMS en diferentes poblaciones.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="unit-nav">
-        <a href="unidad2.html">
-          <span class="label">← Unidad 2</span>
-          <span>Asepsia y Antisepsia</span>
-        </a>
-        <a href="unidad4.html" class="next">
-          <span class="label">Unidad 4 →</span>
-          <span>Protocolos y Normativa</span>
-        </a>
-      </div>
+      <p>La documentación de la evaluación de riesgos debe incluir: identificación del peligro, valoración del riesgo, medidas de control propuestas, responsable de implementación y fecha de revisión. Este registro es obligatorio según el Decreto Ejecutivo 2393 y debe estar disponible para inspección.</p>
     </div>
   </div>
+</div>
+
+<div class="topic-section" id="s3-2">
+  <div class="topic-header">
+    <div class="topic-num u3">3.2</div>
+    <h2>Prevención de Riesgos</h2>
+    <span class="toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <div class="topic-content">
+      <h3>Protocolo ante Accidentes de Exposición Ocupacional (AEE)</h3>
+      <img src="../img/kit-purpura-pasos.svg" alt="Protocolo ante AEE" class="responsive-img">
+
+      <p>Cuando ocurre un AEE (pinchazo, salpicadura en mucosas o contacto con piel lesionada), se debe seguir este protocolo de atención inmediata:</p>
+
+      <ol>
+        <li><strong>Contener:</strong> En caso de pinchazo, no exprimir la herida porque puede aumentar la cantidad de sangre contaminada que ingresa al organismo. Dejar sangrar libremente durante 1-2 minutos para que la sangre arrastre los microorganismos hacia el exterior. Lavar con abundante agua y jabón. Si la exposición fue en mucosas oculares, irrigar con solución salina estéril durante al menos 15 minutos.</li>
+        <li><strong>Reportar:</strong> Notificar inmediatamente al supervisor responsable. Documentar en el formato oficial de reporte de AEE, registrando: fecha, hora, tipo de exposición (pinchazo, salpicadura, contacto con mucosa), fuente (paciente conocido o desconocido), vía de transmisión y medidas inmediatas tomadas.</li>
+        <li><strong>Evaluar:</strong> Identificar al paciente fuente (si es posible) y solicitar su consentimiento para pruebas serológicas de HIV, HBV y HCV. Evaluar la profundidad de la herida y el volumen de exposición.</li>
+        <li><strong>PEP (profilaxis post-exposición):</strong> Iniciar la profilaxis lo antes posible, idealmente en las primeras 2 horas y siempre dentro de las primeras 72 horas. La eficacia disminuye significativamente después de 72 horas.</li>
+        <li><strong>Seguimiento:</strong> Serología basal (inmediata), y controles a los 3, 6 y 12 meses. Para HIV, seguimiento hasta 18 meses.</li>
+      </ol>
+
+      <h3>Profilaxis post-exposición (PEP) — "Kit Púrpura"</h3>
+      <div class="definition"><strong>PEP (Profilaxis Post-Exposición):</strong> Tratamiento farmacológico preventivo que se administra tras un AEE para reducir el riesgo de infección por HIV, hepatitis B y hepatitis C. En el material de esta asignatura se la denomina "Kit Púrpura". Debe iniciarse lo antes posible (idealmente <2 horas) y dentro de las primeras 72 horas, completando 28 días de tratamiento.</div>
+
+      <ul>
+        <li><strong>Para HIV:</strong> Esquema según las guías internacionales (OMS, 2018): Tenofovir (300 mg/día) + Emtricitabina (200 mg/día) + Raltegravir (400 mg cada 12 horas) durante 28 días. La adherencia completa al tratamiento es crucial.</li>
+        <li><strong>Para Hepatitis B:</strong> Si el trabajador no tiene anticuerpos protectores (anti-HBs < 10 mUI/mL), se administra inmunoglobulina anti-hepatitis B (HBIG) y se inicia o refuerza el esquema de vacunación.</li>
+        <li><strong>Para Hepatitis C:</strong> No existe profilaxis disponible. El manejo se limita al seguimiento serológico a los 3, 6 y 12 meses.</li>
+      </ul>
+
+      <div class="highlight">Aclaración: el <strong>"Código Púrpura"</strong> del sistema de salud ecuatoriano es un protocolo de atención a víctimas de violencia basada en género — no debe confundirse con la profilaxis post-exposición. Se desarrolla en la Unidad 4.</div>
+
+      <h3>Vacunación del personal odontológico</h3>
+      <ul>
+        <li><strong>Hepatitis B (OBLIGATORIA):</strong> Esquema de 3 dosis (0, 1 y 6 meses) con vacuna recombinante de antígeno de superficie (HBsAg). Después del esquema, se debe verificar la seroconversión: anti-HBs ≥ 10 mUI/mL. El riesgo de contagio por pinchazo con sangre HBV+ sin vacuna es del 6-30%.</li>
+        <li><strong>Influenza:</strong> Vacuna anual, preferiblemente antes de la temporada de invierno (marzo-abril en Ecuador).</li>
+        <li><strong>Tétanos-difteria (Td):</strong> Refuerzo cada 10 años.</li>
+        <li><strong>Otras según riesgo:</strong> Sarampión, rubéola, varicela, COVID-19.</li>
+      </ul>
+
+      <h3>Emergencias médicas en el consultorio dental</h3>
+      <img src="../img/emergencias-consultorio.svg" alt="Emergencias en el consultorio dental" class="responsive-img">
+      <ul>
+        <li><strong>Síncope (50-60% de emergencias):</strong> Desmayo causado por miedo, ansiedad, anestesia local o posición supina prolongada. Manejo: posición de Trendelenburg (decúbito supino con piernas elevadas 15-30°), oxígeno, compresión firme en puntos de presión (esternón, ángulo de la mandíbula), monitoreo de signos vitales.</li>
+        <li><strong>Reacción anafiláctica:</strong> Emergencia potencialmente mortal por anestésicos locales, antibióticos u otros medicamentos. Signos: urticaria, edema de glotis, hipotensión, broncoespasmo. Tratamiento: epinefrina (adrenalina) 0.01-0.05 mg/kg IM en tercio medio del muslo, repetir cada 5-15 min. Solicitar ayuda de emergencia, oxígeno a alto flujo, posición semifowler.</li>
+        <li><strong>Paro cardiorrespiratorio (PCR):</strong> Secuencia de RCP: 30 compresiones torácicas (100-120/min, profundidad 5-6 cm) intercaladas con 2 ventilaciones de rescate. Usar DEA (Desfibrilador Externo Automático) si está disponible. Mantener hasta llegada del equipo de emergencia.</li>
+      </ul>
+
+      <h3>Kit de emergencia médica del consultorio</h3>
+      <p>Todo consultorio dental debe contar con un kit de emergencia actualizado y revisado periódicamente, con al menos los siguientes medicamentos y equipos:</p>
+      <table>
+        <thead>
+          <tr><th>Medicamento / equipo</th><th>Presentación y dosis</th><th>Indicación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Adrenalina (epinefrina)</strong></td><td>Solución 1:1000, 0.3-0.5 mg IM en tercio medio del muslo</td><td>Anafilaxia (repetir cada 5-15 min)</td></tr>
+          <tr><td><strong>Difenhidramina</strong></td><td>25-50 mg IM u oral</td><td>Reacciones alérgicas leves</td></tr>
+          <tr><td><strong>Salbutamol</strong></td><td>Inhalador MDI 100 µg/dosis, 2 puff (repetible)</td><td>Crisis asmática o broncoespasmo</td></tr>
+          <tr><td><strong>Aspirina (AAS)</strong></td><td>160-325 mg masticable</td><td>Sospecha de infarto agudo de miocardio</td></tr>
+          <tr><td><strong>Glucosa oral</strong></td><td>15-20 g por vía oral</td><td>Hipoglucemia en paciente consciente</td></tr>
+          <tr><td><strong>Oxígeno</strong></td><td>Tanque portátil con mascarilla y flujómetro</td><td>Apoyo en todas las emergencias</td></tr>
+        </tbody>
+      </table>
+
+      <div class="highlight">Nota: medicamentos de protocolos avanzados como la atropina (0.5-1 mg IV) corresponden al manejo hospitalario (ACLS) y no forman parte del kit básico del consultorio dental.</div>
+    </div>
+  </div>
+</div>
+
+<div class="topic-section" id="s3-3">
+  <div class="topic-header">
+    <div class="topic-num u3">3.3</div>
+    <h2>Ergonomía Odontológica</h2>
+    <span class="toggle">▼</span>
+  </div>
+  <div class="topic-body">
+    <div class="topic-content">
+      <div class="definition"><strong>Ergonomía:</strong> Del griego "ergon" (trabajo) y "nomos" (ley). Estudia la relación entre el ser humano y su entorno laboral, buscando mejorar el bienestar del trabajador y la eficiencia del sistema. En odontología, entre el 60% y 80% de los profesionales sienten dolor musculoesquelético durante su carrera.</div>
+
+      <h3>Cinco principios ergonómicos</h3>
+      <ul>
+        <li><strong>1. Diseñar para las capacidades humanas:</strong> El puesto de trabajo debe adaptarse al trabajador, no al revés. Esto implica ajustar la altura del sillón, la posición del instrumental y la iluminación según las necesidades individuales.</li>
+        <li><strong>2. Eliminar peligros en la fuente:</strong> Rediseñar herramientas y procesos para minimizar riesgos ergonómicos antes de que ocurran, en lugar de depender solo de la capacitación del trabajador.</li>
+        <li><strong>3. Facilitar adaptación:</strong> Ajustes individuales del equipo según cada odontólogo (altura del taburete, ángulo de la lámpara, posición del instrumental).</li>
+        <li><strong>4. Compensar límites:</strong> Uso de tecnología asistiva cuando la postura ideal no es alcanzable (microscopios, cámaras intraorales, sistemas de succión mejorados).</li>
+        <li><strong>5. Soluciones prácticas:</strong> Cada intervención debe ser factible en el contexto específico del consultorio dental.</li>
+      </ul>
+
+      <h3>Diseño ergonómico del consultorio dental</h3>
+      <img src="../img/ergonomia-consultorio.png" alt="Diseño ergonómico del consultorio dental" class="responsive-img">
+
+      <ul>
+        <li><strong>Sillón del paciente:</strong> Altura ajustable de 40 a 55 cm. Para maxilar inferior, posición baja (40-45 cm); para maxilar superior, posición alta (50-55 cm). Inclinación del respaldo: 15-30° para maxilar inferior.</li>
+        <li><strong>Taburete del odontólogo:</strong> Base de 5 ruedas para estabilidad y movilidad. Ajuste neumático de altura. Respaldo lumbar ajustable en altura y profundidad. Sin reposabrazos para facilitar el acercamiento al paciente. Posición: ligeramente por encima del nivel del sillón del paciente.</li>
+        <li><strong>Zonas de alcance:</strong> Zona primaria (15-25 cm): instrumental más utilizado (explorador, espejo, sonda). Zona secundaria (25-45 cm): instrumental de uso frecuente. Zona terciaria (>45 cm): uso ocasional.</li>
+        <li><strong>Iluminación:</strong> Lámpara operatoria: 25,000-30,000 lux en el punto de trabajo, temperatura de color 5,000-5,500K (luz blanca neutra). Iluminación ambiental: ≥500 lux. Ángulo de iluminación: 60-80° para evitar sombras.</li>
+      </ul>
+
+      <h3>Lesiones musculoesqueléticas más frecuentes</h3>
+      <img src="../img/lesiones-lms.svg" alt="Lesiones musculoesqueléticas en odontología" class="responsive-img">
+      <ul>
+        <li><strong>Lumbalgia mecánica (60-70%):</strong> La más prevalente. Afecta los discos L4-L5 y L5-S1. La postura sentada genera presión intradiscal 40% mayor que la de pie, y la flexión del tronco la incrementa en un 90%. Prevención: soporte lumbar, ajuste de altura, pausas cada 60-90 minutos.</li>
+        <li><strong>Cervicalgia (40-60%):</strong> Causada por la flexión lateral y anterior sostenida del cuello para ver el campo de trabajo, sobre todo en molares posteriores. Músculos afectados: trapecio superior, esternocleidomastoideo, escalenos. Se agrava con iluminación deficiente.</li>
+        <li><strong>Tendinitis (20-40%):</strong> Tendinitis del manguito rotador (elevación del brazo) y tendinitis de De Quervain (pulgar, por movimientos de presión-giro). Común en odontólogos con muchas restauraciones y endodoncias.</li>
+        <li><strong>Síndrome del túnel carpiano (10-15%):</strong> Compresión del nervio mediano en el canal carpiano. Se manifiesta con hormigueo, entumecimiento y dolor en pulgar, índice y medio. Puede ser incapacitante sin tratamiento.</li>
+      </ul>
+
+      <h3>Protocolo de estiramientos pre-clínica (5 minutos)</h3>
+      <ol>
+        <li><strong>Rotación de cuello:</strong> 10 rotaciones lentas por lado. Relaja los músculos cervicales y mejora la movilidad.</li>
+        <li><strong>Inclinación lateral del cuello:</strong> Mantener 15 segundos por lado. Estira el trapecio superior.</li>
+        <li><strong>Elevación de hombros:</strong> 10 repeticiones. Eleva los hombros hacia las orejas y suelta. Libera tensión en trapecios.</li>
+        <li><strong>Rotación de hombros:</strong> 10 hacia adelante y 10 hacia atrás. Moviliza la articulación glenohumeral.</li>
+        <li><strong>Extensión de muñecas:</strong> Mantener 15 segundos por lado. Estira flexores y extensores del antebrazo.</li>
+        <li><strong>Apertura y cierre de manos:</strong> 10 repeticiones. Abre y cierra los puños vigorosamente. Mejora la circulación en las extremidades superiores.</li>
+        <li><strong>Rotación de tronco:</strong> 10 repeticiones por lado. Moviliza la columna vertebral y alivia la tensión lumbar.</li>
+      </ol>
+
+      <div class="highlight">Regla 20-20-20: Cada 20 minutos, mirar un objeto a 6 metros durante 20 segundos. Pausas activas de 5-10 minutos cada 60-90 minutos.</div>
+
+      <div class="definition"><strong>Modelo de Demanda-Control-Soporte de Karasek:</strong> El estrés laboral más dañino aparece cuando hay alta demanda (exceso de pacientes, presión de tiempo), bajo control (poca autonomía, ritmo impuesto) y bajo soporte social (aislamiento, falta de apoyo). Este perfil se asocia con más riesgo de trastornos musculoesqueléticos, enfermedad cardiovascular, burnout y absentismo.</div>
+
+      <h3>Herramientas y accesorios ergonómicos</h3>
+      <ul>
+        <li><strong>Microscopio dental:</strong> Permite trabajar sin inclinar el cuello, manteniendo postura ergonómica. Reduce la fatiga visual y mejora la precisión en endodoncia y operatoria.</li>
+        <li><strong>Cámara intraoral:</strong> Proyecta la imagen del campo de trabajo en un monitor, evitando que el odontólogo se incline. Reduce la flexión del cuello en un 60-80%.</li>
+        <li><strong>Sistemas de succión de alta eficiencia:</strong> Reducen la necesidad de aspiración manual y mantienen el campo de trabajo limpio sin esfuerzo adicional del operador.</li>
+        <li><strong>Instrumental ergonómico:</strong> Mangos con mayor diámetro (para reducir la fuerza de prensión), superficies antideslizantes, diseño que minimiza la desviación cubital de la muñeca.</li>
+        <li><strong>Aspiradores con agarre neutral:</strong> Diseñados para reducir la carga sobre los músculos del antebrazo.</li>
+        <li><strong>Soportes para pies:</strong> Reposapiés ajustables que mantienen los muslos paralelos al suelo y reducen la presión lumbar.</li>
+      </ul>
+
+      <h3>Capacitación, concienciación e investigación en ergonomía</h3>
+      <ul>
+        <li><strong>Programas de capacitación:</strong> Talleres prácticos sobre posturas correctas, uso de herramientas ergonómicas, técnicas de estiramiento. Al inicio de la formación y refrescados periódicamente.</li>
+        <li><strong>Evaluación y mejora continua:</strong> Aplicación periódica del cuestionario NORDIC y herramientas RULA/REBA para detectar cambios en la prevalencia de LMS. Los resultados se revisan en reuniones de equipo y se traducen en acciones correctivas.</li>
+        <li><strong>Casos de estudio:</strong> Análisis de casos de odontólogos con lesiones por malas prácticas ergonómicas, identificando factores de riesgo e intervenciones efectivas.</li>
+        <li><strong>Investigación y avances:</strong> La ergonomía odontológica evoluciona constantemente. Los avances incluyen sillas con tecnología de memoria, sistemas de posicionamiento robótico, herramientas con retroalimentación de fuerza, y estudios epidemiológicos sobre LMS en diferentes poblaciones.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="fuentes">
+  <h3>Fuentes</h3>
+  <ul>
+    <li>Decreto Ejecutivo 2393 — Reglamento de Seguridad y Salud de los Trabajadores (R.O. 565, 1986).</li>
+    <li>Ley Orgánica de Salud — Ley 67, R.O. Suplemento 423 (2006), Arts. 6.14, 64 y 96-107.</li>
+    <li>Resolución C.D. 513 del IESS — Reglamento del Seguro General de Riesgos del Trabajo (R.O. EE 632, 2016).</li>
+    <li>OMS — Updated recommendations on first-line and second-line antiretroviral regimens and post-exposure prophylaxis (WHO/CDS/HIV/18.51, 2018).</li>
+    <li>Literatura estándar de emergencias médicas en consultorio dental (ADA y textos de farmacología odontológica).</li>
+  </ul>
+</div>
+
+
+<div class="complete-bar">
+  <button class="btn-accent" id="markComplete" type="button">Marcar unidad como completada</button>
+</div>
+
+<div class="unit-nav">
+  <a href="unidad2.html">
+    <span class="label">← Unidad 2</span>
+    <span>Asepsia y Antisepsia</span>
+  </a>
+  <a href="unidad4.html" class="next">
+    <span class="label">Unidad 4 →</span>
+    <span>Protocolos y Normativa</span>
+  </a>
+</div>
+
+
+  </div>
+</main>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba" type="button">↑</button>
 
   <script src="../js/main.js"></script>
 </body>
