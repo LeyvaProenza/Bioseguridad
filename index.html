@@ -15,6 +15,8 @@
 
 </head>
 <body>
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
 <aside class="sidebar" id="sidebar">
   <div class="sidebar-header">
     <h1>Bioseguridad y Salud Ocupacional</h1>
@@ -115,8 +117,13 @@
   <p>Contenido educativo basado en el sílabo de la asignatura del 3er semestre de Odontología — UNACH 2024. Aprende los fundamentos de bioseguridad, asepsia, ergonomía y normativa para una práctica dental segura.</p>
 </div>
 
+<div class="progress-summary" id="progressSummary">
+  <span class="progress-label">0 de 4 unidades completadas</span>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+</div>
+
 <div class="units-grid">
-  <div class="unit-card u1">
+  <div class="unit-card u1" data-unit="u1">
     <div class="card-header">
       <div class="card-num">1</div>
       <div>
@@ -132,7 +139,7 @@
     <a href="pages/unidad1.html" class="btn btn-primary">Explorar unidad →</a>
   </div>
 
-  <div class="unit-card u2">
+  <div class="unit-card u2" data-unit="u2">
     <div class="card-header">
       <div class="card-num">2</div>
       <div>
@@ -148,7 +155,7 @@
     <a href="pages/unidad2.html" class="btn btn-primary">Explorar unidad →</a>
   </div>
 
-  <div class="unit-card u3">
+  <div class="unit-card u3" data-unit="u3">
     <div class="card-header">
       <div class="card-num">3</div>
       <div>
@@ -164,7 +171,7 @@
     <a href="pages/unidad3.html" class="btn btn-primary">Explorar unidad →</a>
   </div>
 
-  <div class="unit-card u4">
+  <div class="unit-card u4" data-unit="u4">
     <div class="card-header">
       <div class="card-num">4</div>
       <div>
@@ -182,11 +189,13 @@
 </div>
 
 <div class="quick-links">
-  <a href="glossary.html" class="btn-primary"><span aria-hidden="true">📖</span> Glosario de términos</a>
+  <a href="glossary.html" class="btn-accent"><span aria-hidden="true">📖</span> Glosario de términos</a>
 </div>
 
   </div>
 </main>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba" type="button">↑</button>
 
   <script src="js/main.js"></script>
 </body>

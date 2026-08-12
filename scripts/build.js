@@ -102,12 +102,15 @@ for (const page of pages) {
   const scriptTags = (page.scripts || []).map(s => `  <script src="${s}"></script>`).join('\n');
 
   // Assemble full HTML
+  const bodyAttr = vars.UNIT_TAG_CLASS ? ` data-unit="${vars.UNIT_TAG_CLASS}"` : '';
   const fullHtml = `<!DOCTYPE html>
 <html lang="es">
 <head>
 ${headHtml}
 </head>
-<body>
+<body${bodyAttr}>
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
 ${sidebarHtml}
 
 ${overlayHtml}
@@ -121,6 +124,8 @@ ${topbarHtml}
 ${contentHtml}
   </div>
 </main>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba" type="button">↑</button>
 
 ${scriptTags}
 </body>

@@ -14,7 +14,9 @@
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 
 </head>
-<body>
+<body data-unit="u4">
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
 <aside class="sidebar" id="sidebar">
   <div class="sidebar-header">
     <h1>Bioseguridad y Salud Ocupacional</h1>
@@ -114,6 +116,8 @@
   <span class="unit-tag u4">Unidad 4</span>
   <h1>Protocolos y Normativa en Seguridad y Salud en el Trabajo</h1>
 </div>
+
+<nav class="page-toc" id="pageToc" aria-label="Contenido de esta unidad"></nav>
 
 <div class="topic-section" id="s4-1">
   <div class="topic-header">
@@ -285,6 +289,10 @@
 </div>
 
 
+<div class="complete-bar">
+  <button class="btn-accent" id="markComplete" type="button">Marcar unidad como completada</button>
+</div>
+
 <div class="unit-nav">
   <a href="unidad3.html">
     <span class="label">← Unidad 3</span>
@@ -299,6 +307,8 @@
 
   </div>
 </main>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba" type="button">↑</button>
 
   <script src="../js/main.js"></script>
 </body>
