@@ -19,7 +19,7 @@
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
+     inkscape:deskcolor="#DDE6E1"
      inkscape:zoom="3.2597623"
      inkscape:cx="411.83985"
      inkscape:cy="115.19245"
@@ -35,7 +35,7 @@
      font-family="system-ui"
      font-size="17"
      font-weight="700"
-     fill="#2c3e50"
+     fill="#1B2B26"
      text-anchor="middle"
      id="text1">Tipos de Accidentes de Exposición Ocupacional</text>
   <!-- Pinchazo -->
@@ -45,7 +45,7 @@
      width="250"
      height="140"
      rx="12"
-     fill="#e74c3c"
+     fill="#E63946"
      id="rect1" />
   <text
      x="135"
@@ -62,10 +62,10 @@
      y="95"
      font-family="system-ui"
      font-size="10"
-     fill="#fdedec"
+     fill="#FDECEC"
      text-anchor="middle"
      id="text3"
-     style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#fdedec">Herida con cortopunzante</text>
+     style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#FDECEC">Herida con cortopunzante</text>
   <line
      x1="30"
      y1="105"
@@ -79,7 +79,7 @@
      y="122"
      font-family="system-ui"
      font-size="9"
-     fill="#fdedec"
+     fill="#FDECEC"
      id="text4"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Agujas de anestesia</text>
   <text
@@ -87,7 +87,7 @@
      y="136"
      font-family="system-ui"
      font-size="9"
-     fill="#fdedec"
+     fill="#FDECEC"
      id="text5"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Hojas de bisturí</text>
   <text
@@ -95,7 +95,7 @@
      y="150"
      font-family="system-ui"
      font-size="9"
-     fill="#fdedec"
+     fill="#FDECEC"
      id="text6"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Brocas, limas</text>
   <text
@@ -114,7 +114,7 @@
      width="250"
      height="140"
      rx="12"
-     fill="#e67e22"
+     fill="#E9A93D"
      id="rect7" />
   <text
      x="400"
@@ -131,7 +131,7 @@
      y="95"
      font-family="system-ui"
      font-size="10"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      text-anchor="middle"
      id="text9"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">Salpicaduras de sangre/saliva</text>
@@ -148,7 +148,7 @@
      y="122"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text10"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Ojos (más frecuente)</text>
   <text
@@ -156,7 +156,7 @@
      y="136"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text11"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Nariz</text>
   <text
@@ -164,7 +164,7 @@
      y="150"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text12"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Boca</text>
   <text
@@ -183,7 +183,7 @@
      width="250"
      height="140"
      rx="12"
-     fill="#f39c12"
+     fill="#E9A93D"
      id="rect13" />
   <text
      x="665"
@@ -200,7 +200,7 @@
      y="95"
      font-family="system-ui"
      font-size="10"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      text-anchor="middle"
      id="text15"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">Contacto con piel lesionada</text>
@@ -217,7 +217,7 @@
      y="122"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text16"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Heridas abiertas</text>
   <text
@@ -225,7 +225,7 @@
      y="136"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text17"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Dermatitis, eccemas</text>
   <text
@@ -233,7 +233,7 @@
      y="150"
      font-family="system-ui"
      font-size="9"
-     fill="#fef9e7"
+     fill="#FFF8E6"
      id="text18"
      style="-inkscape-font-specification:'system-ui, Normal';font-family:system-ui;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:10.66666667px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">• Piel agrietada</text>
   <text
@@ -252,17 +252,17 @@
      width="780"
      height="40"
      rx="8"
-     fill="#f8f9fa"
-     stroke="#dce1e8"
+     fill="#F2F6F4"
+     stroke="#DDE6E1"
      id="rect19" />
   <text
      x="400"
      y="225"
      font-family="system-ui"
      font-size="12"
-     fill="#2c3e50"
+     fill="#1B2B26"
      text-anchor="middle"
      font-weight="600"
      id="text20"
-     style="-inkscape-font-specification:'system-ui, Semi-Bold';font-family:system-ui;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:13.3333px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#2c3e50">Transmisión por pinchazo: HBV 6-30% · HCV 1.8% · HIV 0.3%</text>
+     style="-inkscape-font-specification:'system-ui, Semi-Bold';font-family:system-ui;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:13.3333px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;fill:#1B2B26">Transmisión por pinchazo: HBV 6-30% · HCV 1.8% · HIV 0.3%</text>
 </svg>
